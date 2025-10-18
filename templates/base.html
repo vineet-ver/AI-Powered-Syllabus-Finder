@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>{{ title or "AI-Powered Syllabus Finder" }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
+  <header>
+    <h1><a href="{{ url_for('index') }}">AI-Powered Syllabus Finder</a></h1>
+    <nav>
+      <a href="{{ url_for('about') }}">About</a>
+    </nav>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  <footer>
+    <p style="text-align: center;">&copy; {{ 2025 }} Syllabus Finder made with ❤️ by Vineet</p>
+  </footer>
+  <script>
+    async function suggest(q){
+      if(!q) return [];
+      const resp = await fetch(`/api/suggest?q=${encodeURIComponent(q)}`);
+      return resp.json();
+    }
+    /* Mouse-follow lighting for topics */
+document.addEventListener?.("mousemove", (e) => {
+  const cards = document.querySelectorAll?.(".topics li");
+  cards?.forEach?.(el => {
+    const rect = el.getBoundingClientRect?.();
+    const x = e.clientX - rect.left;
+    el.style.setProperty("--x", `${x}px`);
+  });
+});
+  </script>
+</body>
+</html>

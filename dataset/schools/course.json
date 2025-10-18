@@ -1,0 +1,512 @@
+[
+  {
+    "exam_name": "UPSC Civil Services (CSE) Prelims",
+    "stream": "Administration",
+    "level": "National",
+    "conducting_body": "Union Public Service Commission",
+    "phase": "Prelims",
+    "subject": "General Studies Paper I",
+    "topics": [
+      "Indian Polity and Governance",
+      "Economic and Social Development",
+      "History of India and Indian National Movement",
+      "Geography: India and World",
+      "Environment and Ecology",
+      "Science and Technology",
+      "Current Affairs"
+    ],
+    "official_link": "https://upsc.gov.in/examinations/revised-syllabus-scheme"
+  },
+  {
+    "exam_name": "UPSC Civil Services (CSE) Prelims",
+    "stream": "Administration",
+    "level": "National",
+    "conducting_body": "Union Public Service Commission",
+    "phase": "Prelims",
+    "subject": "CSAT (General Studies Paper II)",
+    "topics": [
+      "Comprehension",
+      "Interpersonal Skills and Communication",
+      "Logical Reasoning and Analytical Ability",
+      "Decision-making and Problem-solving",
+      "General Mental Ability",
+      "Numeracy and Data Interpretation"
+    ],
+    "official_link": "https://upsc.gov.in/examinations/revised-syllabus-scheme"
+  },
+  {
+    "exam_name": "UPSC Civil Services (CSE) Mains",
+    "stream": "Administration",
+    "level": "National",
+    "conducting_body": "Union Public Service Commission",
+    "phase": "Mains",
+    "subject": "General Studies Paper I",
+    "topics": [
+      "Indian Heritage and Culture",
+      "Modern Indian History and World History",
+      "Society: Salient Features and Issues",
+      "Geography of the World and India"
+    ],
+    "official_link": "https://upsc.gov.in/examinations/revised-syllabus-scheme"
+  },
+  {
+    "exam_name": "UPSC Civil Services (CSE) Mains",
+    "stream": "Administration",
+    "level": "National",
+    "conducting_body": "Union Public Service Commission",
+    "phase": "Mains",
+    "subject": "General Studies Paper II",
+    "topics": [
+      "Polity and Constitution",
+      "Governance and Social Justice",
+      "International Relations"
+    ],
+    "official_link": "https://upsc.gov.in/examinations/revised-syllabus-scheme"
+  },
+  {
+    "exam_name": "UPSC Civil Services (CSE) Mains",
+    "stream": "Administration",
+    "level": "National",
+    "conducting_body": "Union Public Service Commission",
+    "phase": "Mains",
+    "subject": "General Studies Paper III",
+    "topics": [
+      "Economy and Inclusive Growth",
+      "Agriculture",
+      "Science and Technology",
+      "Environment",
+      "Disaster Management",
+      "Internal Security"
+    ],
+    "official_link": "https://upsc.gov.in/examinations/revised-syllabus-scheme"
+  },
+  {
+    "exam_name": "UPSC Civil Services (CSE) Mains",
+    "stream": "Administration",
+    "level": "National",
+    "conducting_body": "Union Public Service Commission",
+    "phase": "Mains",
+    "subject": "General Studies Paper IV",
+    "topics": [
+      "Ethics and Human Interface",
+      "Attitude and Aptitude",
+      "Emotional Intelligence",
+      "Public/Civil Service Values",
+      "Probity in Governance",
+      "Case Studies"
+    ],
+    "official_link": "https://upsc.gov.in/examinations/revised-syllabus-scheme"
+  },
+  {
+    "exam_name": "UPSC Civil Services (CSE) Mains",
+    "stream": "Administration",
+    "level": "National",
+    "conducting_body": "Union Public Service Commission",
+    "phase": "Mains",
+    "subject": "Essay and Language Papers",
+    "topics": [
+      "Essay Writing",
+      "Indian Language (Qualifying)",
+      "English (Qualifying)"
+    ],
+    "official_link": "https://upsc.gov.in/examinations/revised-syllabus-scheme"
+  },
+
+  {
+    "exam_name": "SSC CGL",
+    "stream": "Government",
+    "level": "National",
+    "conducting_body": "Staff Selection Commission",
+    "phase": "Tier 1",
+    "subject": "General Intelligence & Reasoning",
+    "topics": [
+      "Analogy and Classification",
+      "Series and Coding-Decoding",
+      "Syllogism",
+      "Venn Diagrams",
+      "Blood Relations",
+      "Directions and Puzzles"
+    ],
+    "official_link": "https://ssc.gov.in"
+  },
+  {
+    "exam_name": "SSC CGL",
+    "stream": "Government",
+    "level": "National",
+    "conducting_body": "Staff Selection Commission",
+    "phase": "Tier 1",
+    "subject": "Quantitative Aptitude",
+    "topics": [
+      "Number System",
+      "Percentages and Profit & Loss",
+      "Ratio and Proportion",
+      "Simple and Compound Interest",
+      "Average and Mixture",
+      "Time, Work and Distance",
+      "Geometry, Mensuration, Trigonometry",
+      "Data Interpretation"
+    ],
+    "official_link": "https://ssc.gov.in"
+  },
+  {
+    "exam_name": "SSC CGL",
+    "stream": "Government",
+    "level": "National",
+    "conducting_body": "Staff Selection Commission",
+    "phase": "Tier 1",
+    "subject": "English Comprehension",
+    "topics": [
+      "Reading Comprehension",
+      "Vocabulary",
+      "Grammar and Sentence Structure",
+      "Cloze Test",
+      "Para Jumbles",
+      "Error Spotting"
+    ],
+    "official_link": "https://ssc.gov.in"
+  },
+  {
+    "exam_name": "SSC CGL",
+    "stream": "Government",
+    "level": "National",
+    "conducting_body": "Staff Selection Commission",
+    "phase": "Tier 1",
+    "subject": "General Awareness",
+    "topics": [
+      "Static GK and Polity",
+      "History and Geography",
+      "Economy and Budget",
+      "Science and Technology Basics",
+      "Current Affairs"
+    ],
+    "official_link": "https://ssc.gov.in"
+  },
+  {
+    "exam_name": "SSC CGL",
+    "stream": "Government",
+    "level": "National",
+    "conducting_body": "Staff Selection Commission",
+    "phase": "Tier 2",
+    "subject": "Mathematical Abilities",
+    "topics": [
+      "Arithmetic and Algebra",
+      "Geometry and Mensuration",
+      "Trigonometry",
+      "Data Interpretation and Analysis"
+    ],
+    "official_link": "https://ssc.gov.in"
+  },
+  {
+    "exam_name": "SSC CGL",
+    "stream": "Government",
+    "level": "National",
+    "conducting_body": "Staff Selection Commission",
+    "phase": "Tier 2",
+    "subject": "English Language and Comprehension",
+    "topics": [
+      "Reading Comprehension",
+      "Grammar and Usage",
+      "Vocabulary and Idioms",
+      "Synonyms/Antonyms",
+      "Error Correction and Para Completion"
+    ],
+    "official_link": "https://ssc.gov.in"
+  },
+
+  {
+    "exam_name": "SSC CHSL",
+    "stream": "Government",
+    "level": "National",
+    "conducting_body": "Staff Selection Commission",
+    "phase": "Tier 1",
+    "subject": "Quant, Reasoning, English, General Awareness",
+    "topics": [
+      "Arithmetic and DI",
+      "Logical Reasoning and Puzzles",
+      "Grammar and Comprehension",
+      "Static GK and Current Affairs"
+    ],
+    "official_link": "https://ssc.gov.in"
+  },
+
+  {
+    "exam_name": "IBPS PO",
+    "stream": "Banking",
+    "level": "National",
+    "conducting_body": "Institute of Banking Personnel Selection",
+    "phase": "Prelims",
+    "subject": "Quantitative Aptitude, Reasoning Ability, English Language",
+    "topics": [
+      "Arithmetic and Number Series",
+      "Puzzles and Seating Arrangements",
+      "Reading Comprehension and Cloze",
+      "Grammar and Vocab"
+    ],
+    "official_link": "https://www.ibps.in"
+  },
+  {
+    "exam_name": "IBPS PO",
+    "stream": "Banking",
+    "level": "National",
+    "conducting_body": "Institute of Banking Personnel Selection",
+    "phase": "Mains",
+    "subject": "Reasoning & Computer, Data Analysis & Interpretation, English, General Economy/Banking Awareness",
+    "topics": [
+      "Critical Reasoning and Input-Output",
+      "DI: Caselets, Charts, Data Sufficiency",
+      "RC and Vocabulary",
+      "Banking Awareness and Economy",
+      "Computer Aptitude"
+    ],
+    "official_link": "https://www.ibps.in"
+  },
+
+  {
+    "exam_name": "IBPS RRB (Office Assistant/Officer Scale I)",
+    "stream": "Banking",
+    "level": "National",
+    "conducting_body": "Institute of Banking Personnel Selection",
+    "phase": "Prelims",
+    "subject": "Reasoning and Numerical Ability",
+    "topics": [
+      "Puzzles, Coding-Decoding, Syllogism",
+      "Number Series and Arithmetic",
+      "Simplification/Approximation",
+      "DI (tables/charts)"
+    ],
+    "official_link": "https://www.ibps.in"
+  },
+  {
+    "exam_name": "IBPS RRB (Office Assistant/Officer Scale I)",
+    "stream": "Banking",
+    "level": "National",
+    "conducting_body": "Institute of Banking Personnel Selection",
+    "phase": "Mains",
+    "subject": "Reasoning, Quant, GA, Computer, English/Hindi",
+    "topics": [
+      "Advanced Puzzles and Reasoning",
+      "Arithmetic and DI",
+      "Banking/Financial Awareness",
+      "Computer Knowledge",
+      "Language Proficiency"
+    ],
+    "official_link": "https://www.ibps.in"
+  },
+
+  {
+    "exam_name": "SBI PO",
+    "stream": "Banking",
+    "level": "National",
+    "conducting_body": "State Bank of India",
+    "phase": "Prelims",
+    "subject": "Quant, Reasoning, English",
+    "topics": [
+      "Arithmetic and DI",
+      "Puzzles and Seating",
+      "Comprehension and Vocab"
+    ],
+    "official_link": "https://sbi.co.in"
+  },
+  {
+    "exam_name": "SBI PO",
+    "stream": "Banking",
+    "level": "National",
+    "conducting_body": "State Bank of India",
+    "phase": "Mains",
+    "subject": "Reasoning & Computer, Data Analysis, English, GA",
+    "topics": [
+      "High-level Reasoning and Computer Aptitude",
+      "Caselet DI and Data Sufficiency",
+      "Reading Comprehension and Grammar",
+      "Banking and Economy Awareness"
+    ],
+    "official_link": "https://sbi.co.in"
+  },
+
+  {
+    "exam_name": "RRB NTPC",
+    "stream": "Railways",
+    "level": "National",
+    "conducting_body": "Railway Recruitment Board",
+    "phase": "CBT 1",
+    "subject": "General Awareness, Mathematics, General Intelligence & Reasoning",
+    "topics": [
+      "Current Affairs and GK",
+      "Arithmetic and DI",
+      "Analytical Reasoning and Puzzles"
+    ],
+    "official_link": "https://www.rrbcdg.gov.in"
+  },
+  {
+    "exam_name": "RRB Group D",
+    "stream": "Railways",
+    "level": "National",
+    "conducting_body": "Railway Recruitment Board",
+    "phase": "CBT",
+    "subject": "Maths, Reasoning, General Science, GA",
+    "topics": [
+      "Arithmetic Basics",
+      "Reasoning/Aptitude",
+      "Physics/Chemistry/Biology Basics",
+      "General Awareness/Current Affairs"
+    ],
+    "official_link": "https://www.rrbcdg.gov.in"
+  },
+
+  {
+    "exam_name": "NDA",
+    "stream": "Defence",
+    "level": "National",
+    "conducting_body": "UPSC",
+    "phase": "Written",
+    "subject": "Mathematics",
+    "topics": [
+      "Algebra and Trigonometry",
+      "Analytical Geometry",
+      "Differential and Integral Calculus",
+      "Vector Algebra",
+      "Statistics and Probability"
+    ],
+    "official_link": "https://upsc.gov.in"
+  },
+  {
+    "exam_name": "NDA",
+    "stream": "Defence",
+    "level": "National",
+    "conducting_body": "UPSC",
+    "phase": "Written",
+    "subject": "General Ability Test",
+    "topics": [
+      "English",
+      "General Knowledge: Physics, Chemistry, General Science",
+      "History, Geography, Current Events"
+    ],
+    "official_link": "https://upsc.gov.in"
+  },
+
+  {
+    "exam_name": "CDS",
+    "stream": "Defence",
+    "level": "National",
+    "conducting_body": "UPSC",
+    "phase": "Written",
+    "subject": "English, General Knowledge, Elementary Mathematics",
+    "topics": [
+      "Comprehension and Usage",
+      "General Awareness and Defence-related Current Affairs",
+      "Arithmetic and Geometry"
+    ],
+    "official_link": "https://upsc.gov.in"
+  },
+
+  {
+    "exam_name": "AFCAT",
+    "stream": "Defence",
+    "level": "National",
+    "conducting_body": "Indian Air Force",
+    "phase": "Online Test",
+    "subject": "General Awareness, Verbal Ability, Numerical Ability, Reasoning & Military Aptitude",
+    "topics": [
+      "History, Polity, Geography",
+      "English Comprehension and Grammar",
+      "Arithmetic and DI",
+      "Spatial Ability and Reasoning"
+    ],
+    "official_link": "https://afcat.cdac.in"
+  },
+
+  {
+    "exam_name": "UGC NET",
+    "stream": "Academia",
+    "level": "National",
+    "conducting_body": "NTA",
+    "phase": "Paper I",
+    "subject": "Teaching and Research Aptitude",
+    "topics": [
+      "Teaching Aptitude",
+      "Research Aptitude",
+      "Comprehension",
+      "Communication",
+      "Reasoning and Data Interpretation",
+      "Information and Communication Technology",
+      "People, Development and Environment",
+      "Higher Education System"
+    ],
+    "official_link": "https://ugcnet.nta.nic.in"
+  },
+  {
+    "exam_name": "UGC NET",
+    "stream": "Academia",
+    "level": "National",
+    "conducting_body": "NTA",
+    "phase": "Paper II",
+    "subject": "Subject-specific (e.g., Commerce, Computer Science, Management)",
+    "topics": [
+      "Discipline-specific Syllabus as per UGC outline"
+    ],
+    "official_link": "https://ugcnet.nta.nic.in"
+  },
+
+  {
+    "exam_name": "CTET",
+    "stream": "Teaching",
+    "level": "National",
+    "conducting_body": "CBSE",
+    "phase": "Paper I (Classes I–V)",
+    "subject": "Child Development & Pedagogy, Language I, Language II, Mathematics, Environmental Studies",
+    "topics": [
+      "Learning and Pedagogy",
+      "Language Comprehension and Pedagogy",
+      "Number Operations and Geometry",
+      "EVS Content and Pedagogy"
+    ],
+    "official_link": "https://ctet.nic.in"
+  },
+  {
+    "exam_name": "CTET",
+    "stream": "Teaching",
+    "level": "National",
+    "conducting_body": "CBSE",
+    "phase": "Paper II (Classes VI–VIII)",
+    "subject": "Child Development & Pedagogy, Language I, Language II, Mathematics & Science/Social Studies",
+    "topics": [
+      "Adolescent Learners and Pedagogy",
+      "Language Proficiency",
+      "Maths & Science Content and Pedagogy",
+      "Social Studies Content and Pedagogy"
+    ],
+    "official_link": "https://ctet.nic.in"
+  },
+
+  {
+    "exam_name": "CAPF (Assistant Commandant)",
+    "stream": "Defence",
+    "level": "National",
+    "conducting_body": "UPSC",
+    "phase": "Written",
+    "subject": "Paper I: General Ability and Intelligence",
+    "topics": [
+      "General Studies",
+      "General Science",
+      "Current Events",
+      "Indian Polity and Economy",
+      "History and Geography",
+      "Mental Ability"
+    ],
+    "official_link": "https://upsc.gov.in"
+  },
+  {
+    "exam_name": "CAPF (Assistant Commandant)",
+    "stream": "Defence",
+    "level": "National",
+    "conducting_body": "UPSC",
+    "phase": "Written",
+    "subject": "Paper II: General Studies, Essay and Comprehension",
+    "topics": [
+      "Essay Writing",
+      "Comprehension and Précis",
+      "Report Writing and Counter-Arguments"
+    ],
+    "official_link": "https://upsc.gov.in"
+  }
+]

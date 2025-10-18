@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="syllabus">
+  <h2>{{ rec.title }}</h2>
+  <p><strong>Source:</strong> {{ rec.source|capitalize }}</p>
+  {% if rec.class %}<p><strong>Class:</strong> {{ rec.class }}</p>{% endif %}
+  {% if rec.program %}<p><strong>Program:</strong> {{ rec.program }} {% if rec.discipline %} - {{ rec.discipline }}{% endif %}</p>{% endif %}
+  {% if rec.semester %}<p><strong>Semester:</strong> {{ rec.semester }}</p>{% endif %}
+  {% if rec.subject %}<p><strong>Subject:</strong> {{ rec.subject }}</p>{% endif %}
+  {% if rec.official_link %}
+    <p><a href="{{ rec.official_link }}" target="_blank" rel="noopener">Official link</a></p>
+  {% endif %}
+
+  {% if rec.topics %}
+  <h3>Topics</h3>
+  <ul class="topics">
+    {% for t in rec.topics %}
+      <li>{{ t }}</li>
+    {% endfor %}
+  </ul>
+  {% else %}
+    <p>No topics listed.</p>
+  {% endif %}
+</article>
+{% endblock %}

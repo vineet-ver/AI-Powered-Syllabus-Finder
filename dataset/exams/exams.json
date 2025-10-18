@@ -1,0 +1,37 @@
+[
+  {
+    "exam_name": "JEE Main",
+    "stream": "Engineering",
+    "level": "National",
+    "subject": "Physics",
+    "topics": [
+      "Kinematics",
+      "Laws of Motion",
+      "Work, Energy and Power",
+      "Gravitation"
+    ],
+    "official_link": "https://jeemain.nta.nic.in/syllabus"
+  },
+  {
+    "exam_name": "NEET",
+    "stream": "Medical",
+    "subject": "Biology",
+    "topics": [
+      "Cell Structure",
+      "Genetics",
+      "Human Physiology",
+      "Ecology"
+    ]
+  },
+    {
+    "exam_name": "SSC CGL",
+    "stream": "government",
+    "subject": "General Studies , Maths, English, Reasoning, GA, Aptitude",
+    "topics": [
+      "Cell Structure",
+      "Genetics",
+      "Human Physiology",
+      "Ecology"
+    ]
+  }
+]

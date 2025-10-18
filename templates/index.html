@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block content %}
+<section>
+  <form action="{{ url_for('search') }}" method="get" class="search-form">
+    <input type="text" name="q" placeholder="Search exams, classes, courses…" value="{{ query or '' }}" />
+    <button type="submit">Search</button>
+  </form>
+</section>
+
+<section class="pickers">
+  <div class="picker">
+    <h3>Exams</h3>
+    <select id="examSelect" onchange="if(this.value) window.location='/syllabus/'+this.value;">
+      <option value="">Select an exam syllabus…</option>
+      {% for item in exams %}
+        <option value="{{ item.id }}">{{ item.title }}</option>
+      {% endfor %}
+    </select>
+  </div>
+
+  <div class="picker">
+    <h3>Schools</h3>
+    <select id="schoolSelect" onchange="if(this.value) window.location='/syllabus/'+this.value;">
+      <option value="">Select a school syllabus…</option>
+      {% for item in schools %}
+        <option value="{{ item.id }}">{{ item.title }}</option>
+      {% endfor %}
+    </select>
+  </div>
+
+  <div class="picker">
+    <h3>Colleges</h3>
+    <select id="collegeSelect" onchange="if(this.value) window.location='/syllabus/'+this.value;">
+      <option value="">Select a college syllabus…</option>
+      {% for item in colleges %}
+        <option value="{{ item.id }}">{{ item.title }}</option>
+      {% endfor %}
+    </select>
+  </div>
+</section>
+
+{% if results %}
+<section class="results">
+  <h3>Results</h3>
+  <ul>
+    {% for r in results %}
+      <li>
+        <a href="{{ url_for('syllabus_detail', rid=r.id) }}">{{ r.title }}</a>
+        <small> [{{ r.source }}]</small>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endblock %}

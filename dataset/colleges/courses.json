@@ -1,0 +1,262 @@
+[
+  {
+    "exam_name": "University UG Programme",
+    "stream": "Engineering",
+    "level": "Undergraduate",
+    "conducting_body": "AICTE/University",
+    "program": "B.Tech",
+    "discipline": "Computer Science and Engineering",
+    "semester": "1",
+    "subject": "Programming for Problem Solving",
+    "topics": [
+      "C programming basics",
+      "Control structures and functions",
+      "Arrays, pointers, strings",
+      "Structures and file handling",
+      "Problem decomposition and debugging"
+    ],
+    "credits": 5,
+    "framework": "AICTE Model Curriculum",
+    "official_link": "https://www.aicte-india.org/education/model-syllabus"
+  },
+  {
+    "exam_name": "University UG Programme",
+    "stream": "Engineering",
+    "level": "Undergraduate",
+    "conducting_body": "AICTE/University",
+    "program": "B.Tech",
+    "discipline": "Computer Science and Engineering",
+    "semester": "1",
+    "subject": "Engineering Mathematics I",
+    "topics": [
+      "Limits, continuity and differentiability",
+      "Partial derivatives and applications",
+      "Multiple integrals",
+      "Vector calculus",
+      "First order ODEs"
+    ],
+    "credits": 4,
+    "framework": "AICTE Model Curriculum",
+    "official_link": "https://www.aicte-india.org/education/model-syllabus"
+  },
+  {
+    "exam_name": "University UG Programme",
+    "stream": "Engineering",
+    "level": "Undergraduate",
+    "conducting_body": "AICTE/University",
+    "program": "B.Tech",
+    "discipline": "Computer Science and Engineering",
+    "semester": "1",
+    "subject": "Basic Electrical Engineering",
+    "topics": [
+      "DC circuits and network theorems",
+      "Single-phase AC circuits",
+      "Transformers and basics of machines",
+      "Semiconductor devices (intro)",
+      "Electrical safety"
+    ],
+    "credits": 5,
+    "framework": "AICTE Model Curriculum",
+    "official_link": "https://www.aicte-india.org/education/model-syllabus"
+  },
+  {
+    "exam_name": "University UG Programme",
+    "stream": "Engineering",
+    "level": "Undergraduate",
+    "conducting_body": "AICTE/University",
+    "program": "B.Tech",
+    "discipline": "Computer Science and Engineering",
+    "semester": "2",
+    "subject": "Data Structures",
+    "topics": [
+      "Arrays and linked lists",
+      "Stacks and queues",
+      "Trees and graphs",
+      "Searching and sorting",
+      "Hashing and complexity"
+    ],
+    "credits": 4,
+    "framework": "AICTE Model Curriculum",
+    "official_link": "https://www.aicte-india.org/education/model-syllabus"
+  },
+  {
+    "exam_name": "University UG Programme",
+    "stream": "Engineering",
+    "level": "Undergraduate",
+    "conducting_body": "AICTE/University",
+    "program": "B.Tech",
+    "discipline": "Computer Science and Engineering",
+    "semester": "2",
+    "subject": "Engineering Mathematics II",
+    "topics": [
+      "Linear algebra (matrices, eigenvalues)",
+      "Laplace transforms",
+      "Fourier series and transforms",
+      "Second-order ODEs and PDEs (intro)",
+      "Complex analysis (intro)"
+    ],
+    "credits": 4,
+    "framework": "AICTE Model Curriculum",
+    "official_link": "https://www.aicte-india.org/education/model-syllabus"
+  },
+  {
+    "exam_name": "University UG Programme",
+    "stream": "Science",
+    "level": "Undergraduate",
+    "conducting_body": "UGC/University",
+    "program": "B.Sc.",
+    "discipline": "Computer Science",
+    "semester": "1",
+    "subject": "Introduction to Computer Systems",
+    "topics": [
+      "Computer architecture basics",
+      "Operating system fundamentals",
+      "Number systems and logic",
+      "Networking basics",
+      "Software systems overview"
+    ],
+    "credits": 4,
+    "framework": "UGC NEP CCF-UG",
+    "official_link": "https://csjmu.ac.in/wp-content/uploads/docs/2023/03/framework-ug-programmes.pdf"
+  },
+  {
+    "exam_name": "University UG Programme",
+    "stream": "Science",
+    "level": "Undergraduate",
+    "conducting_body": "UGC/University",
+    "program": "B.Sc.",
+    "discipline": "Mathematics",
+    "semester": "1",
+    "subject": "Calculus",
+    "topics": [
+      "Limits and continuity",
+      "Differentiation and applications",
+      "Integration techniques",
+      "Sequences and series",
+      "Polar coordinates"
+    ],
+    "credits": 4,
+    "framework": "UGC NEP CCF-UG",
+    "official_link": "https://csjmu.ac.in/wp-content/uploads/docs/2023/03/framework-ug-programmes.pdf"
+  },
+  {
+    "exam_name": "University UG Programme",
+    "stream": "Commerce",
+    "level": "Undergraduate",
+    "conducting_body": "UGC/University",
+    "program": "B.Com.",
+    "discipline": "Commerce",
+    "semester": "1",
+    "subject": "Financial Accounting",
+    "topics": [
+      "Accounting concepts and conventions",
+      "Journal, ledger and trial balance",
+      "Bank reconciliation",
+      "Depreciation methods",
+      "Final accounts"
+    ],
+    "credits": 6,
+    "framework": "UGC NEP CCF-UG",
+    "official_link": "https://csjmu.ac.in/wp-content/uploads/docs/2023/03/framework-ug-programmes.pdf"
+  },
+  {
+    "exam_name": "University UG Programme",
+    "stream": "Commerce",
+    "level": "Undergraduate",
+    "conducting_body": "UGC/University",
+    "program": "B.Com.",
+    "discipline": "Commerce",
+    "semester": "2",
+    "subject": "Business Law",
+    "topics": [
+      "Indian Contract Act",
+      "Sale of Goods Act",
+      "Partnership Act (basics)",
+      "Limited Liability Partnership",
+      "Consumer Protection"
+    ],
+    "credits": 4,
+    "framework": "UGC NEP CCF-UG",
+    "official_link": "https://csjmu.ac.in/wp-content/uploads/docs/2023/03/framework-ug-programmes.pdf"
+  },
+  {
+    "exam_name": "University UG Programme",
+    "stream": "Management",
+    "level": "Undergraduate",
+    "conducting_body": "UGC/University",
+    "program": "BBA",
+    "discipline": "Management",
+    "semester": "1",
+    "subject": "Principles of Management",
+    "topics": [
+      "Management functions",
+      "Planning and organizing",
+      "Leadership and motivation",
+      "Control and decision-making",
+      "Business environment"
+    ],
+    "credits": 4,
+    "framework": "UGC NEP CCF-UG",
+    "official_link": "https://csjmu.ac.in/wp-content/uploads/docs/2023/03/framework-ug-programmes.pdf"
+  },
+  {
+    "exam_name": "University UG Programme",
+    "stream": "Arts",
+    "level": "Undergraduate",
+    "conducting_body": "UGC/University",
+    "program": "B.A.",
+    "discipline": "Political Science",
+    "semester": "1",
+    "subject": "Introduction to Political Theory",
+    "topics": [
+      "State, power and authority",
+      "Justice, liberty and equality",
+      "Rights and citizenship",
+      "Democracy and representation",
+      "Contemporary debates"
+    ],
+    "credits": 4,
+    "framework": "UGC NEP CCF-UG",
+    "official_link": "https://www.du.ac.in/index.php?page=cbcs-syllabus"
+  },
+  {
+    "exam_name": "University UG Programme",
+    "stream": "Computer Applications",
+    "level": "Undergraduate",
+    "conducting_body": "UGC/University",
+    "program": "BCA",
+    "discipline": "Computer Applications",
+    "semester": "1",
+    "subject": "Programming in C",
+    "topics": [
+      "Data types and operators",
+      "Control structures",
+      "Functions and arrays",
+      "Pointers and strings",
+      "File I/O"
+    ],
+    "credits": 4,
+    "framework": "UGC NEP CCF-UG",
+    "official_link": "https://www.du.ac.in/index.php?page=cbcs-syllabus"
+  },
+  {
+    "exam_name": "University PG Programme",
+    "stream": "Management",
+    "level": "Postgraduate",
+    "conducting_body": "University",
+    "program": "MBA",
+    "discipline": "Business Administration",
+    "semester": "1",
+    "subject": "Quantitative Techniques",
+    "topics": [
+      "Descriptive statistics",
+      "Probability and distributions",
+      "Sampling and estimation",
+      "Hypothesis testing",
+      "Linear programming"
+    ],
+    "credits": 3,
+    "framework": "University PG Regulations",
+    "official_link": "https://www.du.ac.in/index.php?page=syllabi"
+  }
+]
